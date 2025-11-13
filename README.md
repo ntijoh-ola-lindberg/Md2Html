@@ -1,2 +1,2 @@
 # Md2Html
-aoeu
+A project to learn C# dotnet. Build a MarkDown to HTML converter.
