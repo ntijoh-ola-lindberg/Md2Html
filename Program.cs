@@ -5,12 +5,10 @@
         TestRunner.RunTests(ConvertMarkdown);
     }
 
-    // 🧩 Students edit this method
     static string ConvertMarkdown(string md)
     {
         string html = md;
 
-        // Example conversions to start with
         if (html.StartsWith("## "))
             html = "<h2>" + html.Substring(3) + "</h2>";
         else if (html.StartsWith("# "))

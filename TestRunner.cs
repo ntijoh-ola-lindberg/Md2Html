@@ -18,13 +18,14 @@ class TestRunner
             }
             else
             {
-                Console.WriteLine($"❌ FAIL: {test.markdown}");
-                Console.WriteLine($"Expected: {test.html}");
-                Console.WriteLine($"Got:      {output}\n");
+                Console.WriteLine($"❌ FAIL: {test.markdown.Trim()}\n");
+                Console.WriteLine($"   Expected: {test.html.Trim()}");
+                Console.WriteLine($"   Got:      {output.Trim()}\n");
             }
+            Console.WriteLine($"- - - - - - - - - - - - - - - - - - - - - - - -\n");
         }
 
-        Console.WriteLine($"\n{passed}/{tests!.Count} tests passed.");
+        Console.WriteLine($"📊 SUMMARY: {passed} / {tests!.Count} tests passed\n");
     }
 
     record Test(string markdown, string html);
